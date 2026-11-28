@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.22128A
 test_cases:
 - expected_values:
+    A1_FUEL_T: 3.75
+  response: 7E80462128A45
+- expected_values:
     A1_FUEL_T: 5.25
   response: 7E80462128A47
 - expected_values:
