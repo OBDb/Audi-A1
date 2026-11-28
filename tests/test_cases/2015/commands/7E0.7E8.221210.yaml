@@ -10,5 +10,5 @@ test_cases:
     A1_KNOCK_SENS_CYL_4: 6.20186
   response: 7E80562121004FF
 - expected_values:
-    A1_KNOCK_SENS_CYL_4: 12.0643
-  response: 7E80562121009B8
+    A1_KNOCK_SENS_CYL_4: 15.26948
+  response: 7E8056212100C4D

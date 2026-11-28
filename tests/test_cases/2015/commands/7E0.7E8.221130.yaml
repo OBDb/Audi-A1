@@ -4,17 +4,8 @@ test_cases:
     A1_CLT_FAN_1_CMD_DUTY: 10.15
   response: 7E80562113003F7
 - expected_values:
-    A1_CLT_FAN_1_CMD_DUTY: 11.33
-  response: 7E805621130046D
+    A1_CLT_FAN_1_CMD_DUTY: 15.62
+  response: 7E805621130061A
 - expected_values:
-    A1_CLT_FAN_1_CMD_DUTY: 12.5
-  response: 7E80562113004E2
-- expected_values:
-    A1_CLT_FAN_1_CMD_DUTY: 13.28
-  response: '7E8056211300530'
-- expected_values:
-    A1_CLT_FAN_1_CMD_DUTY: 16.41
-  response: '7E8056211300669'
-- expected_values:
-    A1_CLT_FAN_1_CMD_DUTY: 19.92
-  response: 7E80562113007C8
+    A1_CLT_FAN_1_CMD_DUTY: 19.53
+  response: 7E80562113007A1

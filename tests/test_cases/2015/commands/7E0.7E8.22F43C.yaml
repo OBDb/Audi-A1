@@ -10,5 +10,5 @@ test_cases:
     A1_EXH_GAS_T: 523.1
   response: 7E80562F43C15FF
 - expected_values:
-    A1_EXH_GAS_T: 743.6
-  response: 7E80562F43C1E9C
+    A1_EXH_GAS_T: 762.1
+  response: 7E80562F43C1F55

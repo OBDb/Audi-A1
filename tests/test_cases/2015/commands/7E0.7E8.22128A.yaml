@@ -7,5 +7,5 @@ test_cases:
     A1_FUEL_T: 5.25
   response: 7E80462128A47
 - expected_values:
-    A1_FUEL_T: 81
-  response: 7E80462128AAC
+    A1_FUEL_T: 91.5
+  response: 7E80462128ABA
