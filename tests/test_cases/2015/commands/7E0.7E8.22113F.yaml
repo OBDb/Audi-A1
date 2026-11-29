@@ -7,5 +7,5 @@ test_cases:
     A1_FUEL_RATE: 2.54
   response: 7E80562113F00FE
 - expected_values:
-    A1_FUEL_RATE: 15.59
-  response: 7E80562113F0617
+    A1_FUEL_RATE: 18.51
+  response: 7E80562113F073B

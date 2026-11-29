@@ -10,5 +10,5 @@ test_cases:
     A1_FUEL_PMP_CMD_DUTY: 38.67023
   response: 7E8056211A462FF
 - expected_values:
-    A1_FUEL_PMP_CMD_DUTY: 52.87612
-  response: 7E8056211A4875D
+    A1_FUEL_PMP_CMD_DUTY: 54.48592
+  response: 7E8056211A48B7C
