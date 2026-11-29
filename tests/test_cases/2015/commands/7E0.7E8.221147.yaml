@@ -16,5 +16,8 @@ test_cases:
     A1_MISFIRES_1000REV_C1: 4
   response: '7E8056211470004'
 - expected_values:
+    A1_MISFIRES_1000REV_C1: 10
+  response: 7E805621147000A
+- expected_values:
     A1_MISFIRES_1000REV_C1: 12
   response: 7E805621147000C
