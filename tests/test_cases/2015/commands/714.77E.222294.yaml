@@ -1,8 +1,8 @@
 command_id: 714.77E.222294
 test_cases:
 - expected_values:
-    A1_DTE: 197
-  response: 77E0562229400C5
+    A1_DTE: 186
+  response: 77E0562229400BA
 - expected_values:
     A1_DTE: 255
   response: 77E0562229400FF
