@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.221633
 test_cases:
 - expected_values:
-    A1_LONGITUDINAL_ACCEL_7E0: 0.002
-  response: '7E8056216330002'
+    A1_LONGITUDINAL_ACCEL_7E0: 0.001
+  response: '7E8056216330001'
 - expected_values:
     A1_LONGITUDINAL_ACCEL_7E0: 2.815
   response: 7E8056216330AFF
