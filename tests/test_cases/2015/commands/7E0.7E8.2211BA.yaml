@@ -10,5 +10,8 @@ test_cases:
     A1_OIL_LEVEL: 5.4268
   response: 7E8056211BA34FF
 - expected_values:
+    A1_OIL_LEVEL: 6.5536
+  response: 7E8056211BA4000
+- expected_values:
     A1_OIL_LEVEL: 7.6936
   response: 7E8056211BA4B22
