@@ -7,8 +7,5 @@ test_cases:
     A1_OIL_LEVEL_AVG: 17.408
   response: 7E8056215B91100
 - expected_values:
-    A1_OIL_LEVEL_AVG: 21.5
-  response: 7E8056215B914FF
-- expected_values:
-    A1_OIL_LEVEL_AVG: 24.616
-  response: 7E8056215B9180A
+    A1_OIL_LEVEL_AVG: 131.068
+  response: 7E8056215B97FFF

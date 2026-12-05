@@ -7,5 +7,5 @@ test_cases:
     A1_MISFIRES_C1: 41071
   response: 7E80562114FA06F
 - expected_values:
-    A1_MISFIRES_C1: 41158
-  response: 7E80562114FA0C6
+    A1_MISFIRES_C1: 41163
+  response: 7E80562114FA0CB

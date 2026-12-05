@@ -4,5 +4,11 @@ test_cases:
     A1_CLT_FAN_1_CMD_DUTY: 10.15
   response: 7E80562113003F7
 - expected_values:
+    A1_CLT_FAN_1_CMD_DUTY: 28.12
+  response: 7E8056211300AFC
+- expected_values:
     A1_CLT_FAN_1_CMD_DUTY: 41.01
   response: '7E8056211301005'
+- expected_values:
+    A1_CLT_FAN_1_CMD_DUTY: 42.57
+  response: 7E80562113010A1
