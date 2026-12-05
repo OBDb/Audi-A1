@@ -7,8 +7,8 @@ test_cases:
     A1_KNOCK_SENS_CYL_1: 1.24134
   response: 7E80562120E0100
 - expected_values:
-    A1_KNOCK_SENS_CYL_1: 3.71918
-  response: 7E80562120E02FF
+    A1_KNOCK_SENS_CYL_1: 2.47784
+  response: 7E80562120E01FF
 - expected_values:
     A1_KNOCK_SENS_CYL_1: 14.97854
   response: 7E80562120E0C11
