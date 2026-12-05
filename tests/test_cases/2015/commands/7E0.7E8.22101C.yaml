@@ -7,5 +7,5 @@ test_cases:
     A1_ALTERNATOR_LOAD: 74.12
   response: 7E80562101C1CF4
 - expected_values:
-    A1_ALTERNATOR_LOAD: 93.45
-  response: 7E80562101C2481
+    A1_ALTERNATOR_LOAD: 99.89
+  response: 7E80562101C2705

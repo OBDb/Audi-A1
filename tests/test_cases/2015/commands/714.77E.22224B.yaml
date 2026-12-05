@@ -21,3 +21,6 @@ test_cases:
 - expected_values:
     A1_OIL_WEAR: 108
   response: 77E0562224B006C
+- expected_values:
+    A1_OIL_WEAR: 109
+  response: 77E0562224B006D
