@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.2215B9
 test_cases:
 - expected_values:
-    A1_OIL_LEVEL_AVG: 18.308
-  response: 7E8056215B911E1
+    A1_OIL_LEVEL_AVG: 17.408
+  response: 7E8056215B91100
 - expected_values:
     A1_OIL_LEVEL_AVG: 21.5
   response: 7E8056215B914FF
