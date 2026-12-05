@@ -4,5 +4,5 @@ test_cases:
     A1_CLIMATE_RAD_FAN_CMD_DUTY: 0
   response: 7B00462260700
 - expected_values:
-    A1_CLIMATE_RAD_FAN_CMD_DUTY: 40
-  response: 7B00462260764
+    A1_CLIMATE_RAD_FAN_CMD_DUTY: 42
+  response: 7B00462260769
