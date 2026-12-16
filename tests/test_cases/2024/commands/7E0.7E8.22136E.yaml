@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.22136E
+test_cases:
+- expected_values:
+    A1_CAM_ADJ_INT_BANK_1_ACT: 10.92969
+  response: 7E80562136E0577
+- expected_values:
+    A1_CAM_ADJ_INT_BANK_1_ACT: 10.99219
+  response: 7E80562136E057F
+- expected_values:
+    A1_CAM_ADJ_INT_BANK_1_ACT: 11.00781
+  response: 7E80562136E0581
+- expected_values:
+    A1_CAM_ADJ_INT_BANK_1_ACT: 11.01562
+  response: 7E80562136E0582
+- expected_values:
+    A1_CAM_ADJ_INT_BANK_1_ACT: 11.02344
+  response: 7E80562136E0583
+- expected_values:
+    A1_CAM_ADJ_INT_BANK_1_ACT: 11.0625
+  response: 7E80562136E0588
+- expected_values:
+    A1_CAM_ADJ_INT_BANK_1_ACT: 11.08594
+  response: 7E80562136E058B
+- expected_values:
+    A1_CAM_ADJ_INT_BANK_1_ACT: 11.10156
+  response: 7E80562136E058D

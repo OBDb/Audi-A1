@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221004
+test_cases:
+- expected_values:
+    A1_AAT_V2: 0.17969
+  response: '7E8056210040017'
+- expected_values:
+    A1_AAT_V2: 0.19531
+  response: '7E8056210040019'
+- expected_values:
+    A1_AAT_V2: 0.21094
+  response: 7E805621004001B
+- expected_values:
+    A1_AAT_V2: 0.21875
+  response: 7E805621004001C
+- expected_values:
+    A1_AAT_V2: 0.23438
+  response: 7E805621004001E
+- expected_values:
+    A1_AAT_V2: 0.24219
+  response: 7E805621004001F

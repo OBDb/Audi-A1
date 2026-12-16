@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.223839
+test_cases:
+- expected_values:
+    A1_MQB_TCM_CLUTCH_2_ACTUAL_TORQUE: 50.95
+  response: 7E905623839FB03

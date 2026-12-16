@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22F43C
+test_cases:
+- expected_values:
+    A1_EXH_GAS_T: 376.8
+  response: 7E80562F43C1048
+- expected_values:
+    A1_EXH_GAS_T: 377.9
+  response: 7E80562F43C1053
+- expected_values:
+    A1_EXH_GAS_T: 379.2
+  response: 7E80562F43C1060
+- expected_values:
+    A1_EXH_GAS_T: 381.2
+  response: 7E80562F43C1074
+- expected_values:
+    A1_EXH_GAS_T: 384.6
+  response: 7E80562F43C1096

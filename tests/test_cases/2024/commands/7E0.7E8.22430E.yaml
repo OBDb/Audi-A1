@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22430E
+test_cases:
+- expected_values:
+    A1_NUM_INJECTIONS: 6512
+  response: 7E80562430E1970
+- expected_values:
+    A1_NUM_INJECTIONS: 11044
+  response: 7E80562430E2B24
+- expected_values:
+    A1_NUM_INJECTIONS: 12571
+  response: 7E80562430E311B
+- expected_values:
+    A1_NUM_INJECTIONS: 13597
+  response: 7E80562430E351D
+- expected_values:
+    A1_NUM_INJECTIONS: 14395
+  response: 7E80562430E383B
+- expected_values:
+    A1_NUM_INJECTIONS: 15153
+  response: 7E80562430E3B31

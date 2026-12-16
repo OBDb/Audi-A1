@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2210BE
+test_cases:
+- expected_values:
+    A1_REQ_TQ_AMOUNT: 3.4
+  response: 7E8056210BE0022
+- expected_values:
+    A1_REQ_TQ_AMOUNT: 5.5
+  response: 7E8056210BE0037
+- expected_values:
+    A1_REQ_TQ_AMOUNT: 5.8
+  response: 7E8056210BE003A
+- expected_values:
+    A1_REQ_TQ_AMOUNT: 5.9
+  response: 7E8056210BE003B
+- expected_values:
+    A1_REQ_TQ_AMOUNT: 6.2
+  response: 7E8056210BE003E
+- expected_values:
+    A1_REQ_TQ_AMOUNT: 6.6
+  response: 7E8056210BE0042

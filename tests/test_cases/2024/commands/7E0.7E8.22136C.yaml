@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.22136C
+test_cases:
+- expected_values:
+    A1_CAM_ADJ_EXH_BANK_1_ACT: -12.568
+  response: 7E80562136CF9DD
+- expected_values:
+    A1_CAM_ADJ_EXH_BANK_1_ACT: -12.512
+  response: 7E80562136CF9E4
+- expected_values:
+    A1_CAM_ADJ_EXH_BANK_1_ACT: -12.488
+  response: 7E80562136CF9E7
+- expected_values:
+    A1_CAM_ADJ_EXH_BANK_1_ACT: -12.456
+  response: 7E80562136CF9EB
+- expected_values:
+    A1_CAM_ADJ_EXH_BANK_1_ACT: -12.424
+  response: 7E80562136CF9EF
+- expected_values:
+    A1_CAM_ADJ_EXH_BANK_1_ACT: -12.32
+  response: 7E80562136CF9FC

@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221125
+test_cases:
+- expected_values:
+    A1_CAM_ADPT_INT_BANK_1: -0.13184
+  response: 7E805621125FFFA
+- expected_values:
+    A1_CAM_ADPT_INT_BANK_1: -0.10986
+  response: 7E805621125FFFB

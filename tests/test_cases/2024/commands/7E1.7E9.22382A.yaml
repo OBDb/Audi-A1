@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22382A
+test_cases:
+- expected_values:
+    A1_MQB_TCM_TRANSMISSION_PART_2_VALVE_I_CMD: 3074.3
+  response: 7E90562382A1778

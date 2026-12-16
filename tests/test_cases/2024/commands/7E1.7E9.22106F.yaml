@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22106F
+test_cases:
+- expected_values:
+    A1_PQ35_CLUTCH_2_ADAPT_BASIC_CHARAC_POINT_1_MOMENT: 985.65
+  response: 7E90562106F014D

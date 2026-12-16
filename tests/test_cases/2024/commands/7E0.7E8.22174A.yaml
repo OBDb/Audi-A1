@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22174A
+test_cases:
+- expected_values:
+    A1_EXH_CAM_ADPT_BIAS: 0.72511
+  response: 7E80562174A0021
+- expected_values:
+    A1_EXH_CAM_ADPT_BIAS: 0.74708
+  response: 7E80562174A0022
+- expected_values:
+    A1_EXH_CAM_ADPT_BIAS: 0.76905
+  response: 7E80562174A0023
+- expected_values:
+    A1_EXH_CAM_ADPT_BIAS: 0.85695
+  response: 7E80562174A0027

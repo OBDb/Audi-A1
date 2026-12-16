@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221519
+test_cases:
+- expected_values:
+    A1_FUEL_CONS_ACT_DRIVE: 0.04
+  response: '7E8056215190004'
+- expected_values:
+    A1_FUEL_CONS_ACT_DRIVE: 0.05
+  response: '7E8056215190005'
+- expected_values:
+    A1_FUEL_CONS_ACT_DRIVE: 0.07
+  response: '7E8056215190007'
+- expected_values:
+    A1_FUEL_CONS_ACT_DRIVE: 0.08
+  response: '7E8056215190008'
+- expected_values:
+    A1_FUEL_CONS_ACT_DRIVE: 0.09
+  response: '7E8056215190009'
+- expected_values:
+    A1_FUEL_CONS_ACT_DRIVE: 0.1
+  response: 7E805621519000A

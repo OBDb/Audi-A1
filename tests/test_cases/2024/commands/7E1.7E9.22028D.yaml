@@ -1,0 +1,8 @@
+command_id: 7E1.7E9.22028D
+test_cases:
+- expected_values:
+    A1_MQB_TCM_ECU_T: 0
+  response: 7E90562028D002C
+- expected_values:
+    A1_MQB_TCM_ECU_T: 0
+  response: 7E90562028D002D

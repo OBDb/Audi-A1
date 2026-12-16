@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.012F
+test_cases:
+- expected_values:
+    A1_FLI_PCT: 13.72549
+  response: 7E803412F23
+- expected_values:
+    A1_FLI_PCT: 14.90196
+  response: 7E803412F26

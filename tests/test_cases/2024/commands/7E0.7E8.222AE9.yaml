@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.222AE9
+test_cases:
+- expected_values:
+    A1_EXH_GAS_T_CALC_AFTER: 252.89048
+  response: 7E805622AE957AA
+- expected_values:
+    A1_EXH_GAS_T_CALC_AFTER: 254.69536
+  response: 7E805622AE957F7
+- expected_values:
+    A1_EXH_GAS_T_CALC_AFTER: 257.2972
+  response: 7E805622AE95866
+- expected_values:
+    A1_EXH_GAS_T_CALC_AFTER: 261.00072
+  response: 7E805622AE95904
+- expected_values:
+    A1_EXH_GAS_T_CALC_AFTER: 268.68904
+  response: 7E805622AE95A4C
+- expected_values:
+    A1_EXH_GAS_T_CALC_AFTER: 303.80216
+  response: 7E805622AE96026

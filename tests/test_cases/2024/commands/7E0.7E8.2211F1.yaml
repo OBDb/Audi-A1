@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.2211F1
+test_cases:
+- expected_values:
+    A1_PQ35_TRANS_IN_SPD: 1895.5
+  response: 7E8056211F10ECF
+- expected_values:
+    A1_PQ35_TRANS_IN_SPD: 1897.5
+  response: 7E8056211F10ED3
+- expected_values:
+    A1_PQ35_TRANS_IN_SPD: 1922.5
+  response: 7E8056211F10F05
+- expected_values:
+    A1_PQ35_TRANS_IN_SPD: 1957.5
+  response: 7E8056211F10F4B
+- expected_values:
+    A1_PQ35_TRANS_IN_SPD: 1967.5
+  response: 7E8056211F10F5F
+- expected_values:
+    A1_PQ35_TRANS_IN_SPD: 1990
+  response: 7E8056211F10F8C
+- expected_values:
+    A1_PQ35_TRANS_IN_SPD: 1994.5
+  response: 7E8056211F10F95

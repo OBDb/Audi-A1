@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.2215C1
+test_cases:
+- expected_values:
+    A1_IAT_BEFORE_THROTTLE: -39.75
+  response: 7E8056215C10B99
+- expected_values:
+    A1_IAT_BEFORE_THROTTLE: -39.75
+  response: 7E8056215C10BB6
+- expected_values:
+    A1_IAT_BEFORE_THROTTLE: -39.75
+  response: 7E8056215C10BBB
+- expected_values:
+    A1_IAT_BEFORE_THROTTLE: -39.75
+  response: 7E8056215C10BC0
+- expected_values:
+    A1_IAT_BEFORE_THROTTLE: -39.75
+  response: 7E8056215C10BC6
+- expected_values:
+    A1_IAT_BEFORE_THROTTLE: -39.75
+  response: 7E8056215C10BCA
+- expected_values:
+    A1_IAT_BEFORE_THROTTLE: -39.75
+  response: 7E8056215C10BD0

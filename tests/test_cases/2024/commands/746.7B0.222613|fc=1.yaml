@@ -1,0 +1,11 @@
+command_id: 746.7B0.222613|fc=1
+test_cases:
+- expected_values:
+    A1_CABIN_T: 32.1
+  response: 7B0056226130141
+- expected_values:
+    A1_CABIN_T: 32.2
+  response: 7B0056226130142
+- expected_values:
+    A1_CABIN_T: 32.4
+  response: 7B0056226130144

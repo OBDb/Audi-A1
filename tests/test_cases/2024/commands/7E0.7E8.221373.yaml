@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221373
+test_cases:
+- expected_values:
+    A1_CAM_ADJ_INT_BANK_1_SPEC: 11.248
+  response: 7E805621373057E
+- expected_values:
+    A1_CAM_ADJ_INT_BANK_1_SPEC: 11.256
+  response: 7E805621373057F
+- expected_values:
+    A1_CAM_ADJ_INT_BANK_1_SPEC: 11.264
+  response: '7E8056213730580'

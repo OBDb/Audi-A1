@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.222968
+test_cases:
+- expected_values:
+    A1_MIS_VAR_2_3: 27368
+  response: 7E8056229686AE8

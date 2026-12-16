@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22100F
+test_cases:
+- expected_values:
+    A1_MQB_TCM_ENGINE_TORQUE_LOSS: 307.25
+  response: 7E90562100F0118

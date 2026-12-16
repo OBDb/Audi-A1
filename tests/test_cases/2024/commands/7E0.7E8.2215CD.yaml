@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2215CD
+test_cases:
+- expected_values:
+    A1_ECT_RADIATOR_OUTLET_V_1: 16
+  response: 7E8056215CD0B4B
+- expected_values:
+    A1_ECT_RADIATOR_OUTLET_V_1: 16.4
+  response: 7E8056215CD0B4F
+- expected_values:
+    A1_ECT_RADIATOR_OUTLET_V_1: 16.7
+  response: 7E8056215CD0B52
+- expected_values:
+    A1_ECT_RADIATOR_OUTLET_V_1: 16.8
+  response: 7E8056215CD0B53
+- expected_values:
+    A1_ECT_RADIATOR_OUTLET_V_1: 16.9
+  response: 7E8056215CD0B54
+- expected_values:
+    A1_ECT_RADIATOR_OUTLET_V_1: 17
+  response: 7E8056215CD0B55

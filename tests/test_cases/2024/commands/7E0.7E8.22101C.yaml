@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22101C
+test_cases:
+- expected_values:
+    A1_ALTERNATOR_LOAD: 38.68
+  response: 7E80562101C0F1C
+- expected_values:
+    A1_ALTERNATOR_LOAD: 41.91
+  response: 7E80562101C105F

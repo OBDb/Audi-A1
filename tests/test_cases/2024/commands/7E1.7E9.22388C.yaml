@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22388C
+test_cases:
+- expected_values:
+    A1_MQB_TCM_IGNITION_CYCLES: 6413
+  response: 7E90562388C0D19
