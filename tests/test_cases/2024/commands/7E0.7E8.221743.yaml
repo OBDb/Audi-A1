@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221743
+test_cases:
+- expected_values:
+    A1_INTEGRATED_MASS_AIR_SINCE: 484.98384
+  response: '7E8056217430554'
+- expected_values:
+    A1_INTEGRATED_MASS_AIR_SINCE: 827.38812
+  response: '7E8056217430917'
+- expected_values:
+    A1_INTEGRATED_MASS_AIR_SINCE: 969.96768
+  response: 7E8056217430AA8
+- expected_values:
+    A1_INTEGRATED_MASS_AIR_SINCE: 1038.2352
+  response: 7E8056217430B68
+- expected_values:
+    A1_INTEGRATED_MASS_AIR_SINCE: 1094.41368
+  response: 7E8056217430C06
+- expected_values:
+    A1_INTEGRATED_MASS_AIR_SINCE: 1146.681
+  response: 7E8056217430C99

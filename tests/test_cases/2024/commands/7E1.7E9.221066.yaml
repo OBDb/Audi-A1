@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.221066
+test_cases:
+- expected_values:
+    A1_ANALYSIS_CLU_1_T_1: 61.44
+  response: 7E907621066000C6CB4

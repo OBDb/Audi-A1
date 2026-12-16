@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221490
+test_cases:
+- expected_values:
+    A1_BRAKE_BOOSTER_ACT: 987.9561
+  response: 7E80562149062CC
+- expected_values:
+    A1_BRAKE_BOOSTER_ACT: 991.94043
+  response: '7E8056214906332'
+- expected_values:
+    A1_BRAKE_BOOSTER_ACT: 995.92475
+  response: '7E8056214906398'
+- expected_values:
+    A1_BRAKE_BOOSTER_ACT: 999.90908
+  response: 7E80562149063FE

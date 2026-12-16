@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2211F0
+test_cases:
+- expected_values:
+    A1_ACT_TURBO_BOOST: 102.07031
+  response: 7E8056211F03309

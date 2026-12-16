@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221097
+test_cases:
+- expected_values:
+    A1_GEN_POWER: 546.6326
+  response: 7E805621097003A
+- expected_values:
+    A1_GEN_POWER: 603.1808
+  response: '7E8056210970040'
+- expected_values:
+    A1_GEN_POWER: 650.3043
+  response: '7E8056210970045'

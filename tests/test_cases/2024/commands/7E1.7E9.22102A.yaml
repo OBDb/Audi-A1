@@ -1,0 +1,5 @@
+command_id: 7E1.7E9.22102A
+test_cases:
+- expected_values:
+    A1_CLU_CENTER_CENTRAL_T: 8960
+  response: 7E90562102A0023

@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221216
+test_cases:
+- expected_values:
+    A1_REL_LOAD: 14.86116
+  response: 7E805621216027A
+- expected_values:
+    A1_REL_LOAD: 16.22069
+  response: 7E80562121602B4
+- expected_values:
+    A1_REL_LOAD: 16.85358
+  response: 7E80562121602CF
+- expected_values:
+    A1_REL_LOAD: 17.32239
+  response: 7E80562121602E3
+- expected_values:
+    A1_REL_LOAD: 17.53335
+  response: 7E80562121602EC
+- expected_values:
+    A1_REL_LOAD: 17.76775
+  response: 7E80562121602F6

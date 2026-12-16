@@ -1,0 +1,26 @@
+command_id: 713.77D.221816|fc=1
+test_cases:
+- expected_values:
+    A1_AIR_GAB_VACUUM_SNS: 98
+    A1_BRAKE_P_SNS: 42.22
+  response: |-
+    77D100C62181600107E
+    77D21FFFFFFFF0062AA
+- expected_values:
+    A1_AIR_GAB_VACUUM_SNS: 96
+    A1_BRAKE_P_SNS: 42.38
+  response: |-
+    77D100C62181600108E
+    77D21FFFFFFFF0060AA
+- expected_values:
+    A1_AIR_GAB_VACUUM_SNS: 93
+    A1_BRAKE_P_SNS: 42.59
+  response: |-
+    77D100C6218160010A3
+    77D21FFFFFFFF005DAA
+- expected_values:
+    A1_AIR_GAB_VACUUM_SNS: 98
+    A1_BRAKE_P_SNS: 53.53
+  response: |-
+    77D100C6218160114E9
+    77D21FFFFFFFF0062AA

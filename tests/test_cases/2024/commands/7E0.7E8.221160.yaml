@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.221160
+test_cases:
+- expected_values:
+    A1_ODO_HD: 29520.196
+  response: 7E80762116001C27144

@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.22128C
+test_cases:
+- expected_values:
+    A1_AVG_INJ_TIME: 0.4848
+  response: 7E80762128C000004BC
+- expected_values:
+    A1_AVG_INJ_TIME: 0.4912
+  response: 7E80762128C000004CC
+- expected_values:
+    A1_AVG_INJ_TIME: 0.4956
+  response: 7E80762128C000004D7
+- expected_values:
+    A1_AVG_INJ_TIME: 0.498
+  response: 7E80762128C000004DD
+- expected_values:
+    A1_AVG_INJ_TIME: 0.4988
+  response: 7E80762128C000004DF
+- expected_values:
+    A1_AVG_INJ_TIME: 0.5028
+  response: 7E80762128C000004E9
+- expected_values:
+    A1_AVG_INJ_TIME: 0.512
+  response: 7E80762128C00000500
+- expected_values:
+    A1_AVG_INJ_TIME: 0.5156
+  response: 7E80762128C00000509

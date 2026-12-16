@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.2215C0
+test_cases:
+- expected_values:
+    A1_IAT_INT_MANIFOLD_RAW: -39.75
+  response: 7E8056215C00BF1
+- expected_values:
+    A1_IAT_INT_MANIFOLD_RAW: -39
+  response: 7E8056215C00C06
+- expected_values:
+    A1_IAT_INT_MANIFOLD_RAW: -39
+  response: 7E8056215C00C0F
+- expected_values:
+    A1_IAT_INT_MANIFOLD_RAW: -39
+  response: 7E8056215C00C14
+- expected_values:
+    A1_IAT_INT_MANIFOLD_RAW: -39
+  response: 7E8056215C00C17
+- expected_values:
+    A1_IAT_INT_MANIFOLD_RAW: -39
+  response: 7E8056215C00C1A
+- expected_values:
+    A1_IAT_INT_MANIFOLD_RAW: -39
+  response: 7E8056215C00C32

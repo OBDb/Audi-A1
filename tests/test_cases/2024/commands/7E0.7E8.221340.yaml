@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.221340
+test_cases:
+- expected_values:
+    A1_TQ_INCREASE_REQ_ESP: -54508.8
+  response: 7E807621340FFF7AEC0
+- expected_values:
+    A1_TQ_INCREASE_REQ_ESP: -54498.7
+  response: 7E807621340FFF7AF25
+- expected_values:
+    A1_TQ_INCREASE_REQ_ESP: -54495.4
+  response: 7E807621340FFF7AF46
+- expected_values:
+    A1_TQ_INCREASE_REQ_ESP: -54492.1
+  response: 7E807621340FFF7AF67
+- expected_values:
+    A1_TQ_INCREASE_REQ_ESP: -54488.7
+  response: 7E807621340FFF7AF89
+- expected_values:
+    A1_TQ_INCREASE_REQ_ESP: -54485.4
+  response: 7E807621340FFF7AFAA

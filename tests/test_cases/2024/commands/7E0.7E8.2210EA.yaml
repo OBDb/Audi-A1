@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.2210EA
+test_cases:
+- expected_values:
+    A1_OPEN_CAM_SHFT_ANG: -17.8
+  response: 7E8056210EAFF4E
+- expected_values:
+    A1_OPEN_CAM_SHFT_ANG: -17.6
+  response: 7E8056210EAFF50
+- expected_values:
+    A1_OPEN_CAM_SHFT_ANG: -17.5
+  response: 7E8056210EAFF51
+- expected_values:
+    A1_OPEN_CAM_SHFT_ANG: -17.4
+  response: 7E8056210EAFF52
+- expected_values:
+    A1_OPEN_CAM_SHFT_ANG: -17.3
+  response: 7E8056210EAFF53
+- expected_values:
+    A1_OPEN_CAM_SHFT_ANG: -17
+  response: 7E8056210EAFF56
+- expected_values:
+    A1_OPEN_CAM_SHFT_ANG: -16.9
+  response: 7E8056210EAFF57
+- expected_values:
+    A1_OPEN_CAM_SHFT_ANG: -16.4
+  response: 7E8056210EAFF5C
+- expected_values:
+    A1_OPEN_CAM_SHFT_ANG: -16.1
+  response: 7E8056210EAFF5F

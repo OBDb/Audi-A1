@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221010
+test_cases:
+- expected_values:
+    A1_ENG_TQ: 12.6
+  response: 7E805621010007E
+- expected_values:
+    A1_ENG_TQ: 15.1
+  response: '7E8056210100097'

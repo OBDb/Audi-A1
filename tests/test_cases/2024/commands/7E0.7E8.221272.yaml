@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221272
+test_cases:
+- expected_values:
+    A1_EGT_AFTER_CAT: 251.4
+  response: 7E805621272147D
+- expected_values:
+    A1_EGT_AFTER_CAT: 253.3
+  response: '7E8056212721490'
+- expected_values:
+    A1_EGT_AFTER_CAT: 255.6
+  response: 7E80562127214A7
+- expected_values:
+    A1_EGT_AFTER_CAT: 258.4
+  response: 7E80562127214C3
+- expected_values:
+    A1_EGT_AFTER_CAT: 261.5
+  response: 7E80562127214E2
+- expected_values:
+    A1_EGT_AFTER_CAT: 272.8
+  response: '7E8056212721553'
+- expected_values:
+    A1_EGT_AFTER_CAT: 289.2
+  response: 7E80562127215F7
+- expected_values:
+    A1_EGT_AFTER_CAT: 308.4
+  response: 7E80562127216B7

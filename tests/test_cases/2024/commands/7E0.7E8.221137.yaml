@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221137
+test_cases:
+- expected_values:
+    A1_FUEL_PART_EVAP: 0.02343
+  response: '7E80462113703'
+- expected_values:
+    A1_FUEL_PART_EVAP: 0.03124
+  response: '7E80462113704'
+- expected_values:
+    A1_FUEL_PART_EVAP: 0.03905
+  response: '7E80462113705'

@@ -1,0 +1,23 @@
+command_id: 746.7B0.222611|fc=1
+test_cases:
+- expected_values:
+    A1_CLIMATE_LEG_DEFL_T: 63.27
+  response: 7B004622611BE
+- expected_values:
+    A1_CLIMATE_LEG_DEFL_T: 63.936
+  response: 7B004622611C0
+- expected_values:
+    A1_CLIMATE_LEG_DEFL_T: 64.269
+  response: 7B004622611C1
+- expected_values:
+    A1_CLIMATE_LEG_DEFL_T: 64.602
+  response: 7B004622611C2
+- expected_values:
+    A1_CLIMATE_LEG_DEFL_T: 64.935
+  response: 7B004622611C3
+- expected_values:
+    A1_CLIMATE_LEG_DEFL_T: 65.268
+  response: 7B004622611C4
+- expected_values:
+    A1_CLIMATE_LEG_DEFL_T: 65.934
+  response: 7B004622611C6
