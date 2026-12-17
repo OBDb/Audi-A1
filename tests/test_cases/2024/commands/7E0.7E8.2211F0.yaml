@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     A1_ACT_TURBO_BOOST: 102.07031
   response: 7E8056211F03309
+- expected_values:
+    A1_ACT_TURBO_BOOST: 102.28125
+  response: 7E8056211F03324
+- expected_values:
+    A1_ACT_TURBO_BOOST: 109.86719
+  response: 7E8056211F036EF
