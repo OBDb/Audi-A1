@@ -1,11 +1,14 @@
 command_id: 7E0.7E8.2211F0
 test_cases:
 - expected_values:
+    A1_ACT_TURBO_BOOST: 100.8125
+  response: 7E8056211F03268
+- expected_values:
+    A1_ACT_TURBO_BOOST: 101.96875
+  response: 7E8056211F032FC
+- expected_values:
     A1_ACT_TURBO_BOOST: 102.07031
   response: 7E8056211F03309
 - expected_values:
-    A1_ACT_TURBO_BOOST: 102.28125
-  response: 7E8056211F03324
-- expected_values:
-    A1_ACT_TURBO_BOOST: 109.86719
-  response: 7E8056211F036EF
+    A1_ACT_TURBO_BOOST: 125.14062
+  response: 7E8056211F03E92
