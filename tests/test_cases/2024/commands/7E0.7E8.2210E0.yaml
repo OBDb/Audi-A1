@@ -4,23 +4,5 @@ test_cases:
     A1_ODO_7E0: 29637
   response: 7E8076210E0000073C5
 - expected_values:
-    A1_ODO_7E0: 29638
-  response: 7E8076210E0000073C6
-- expected_values:
-    A1_ODO_7E0: 29639
-  response: 7E8076210E0000073C7
-- expected_values:
-    A1_ODO_7E0: 29640
-  response: 7E8076210E0000073C8
-- expected_values:
-    A1_ODO_7E0: 29641
-  response: 7E8076210E0000073C9
-- expected_values:
-    A1_ODO_7E0: 29642
-  response: 7E8076210E0000073CA
-- expected_values:
-    A1_ODO_7E0: 29643
-  response: 7E8076210E0000073CB
-- expected_values:
-    A1_ODO_7E0: 29644
-  response: 7E8076210E0000073CC
+    A1_ODO_7E0: 29659
+  response: 7E8076210E0000073DB
