@@ -4,5 +4,8 @@ test_cases:
     A1_ODO_7E0: 29637
   response: 7E8076210E0000073C5
 - expected_values:
-    A1_ODO_7E0: 29693
-  response: 7E8076210E0000073FD
+    A1_ODO_7E0: 29695
+  response: 7E8076210E0000073FF
+- expected_values:
+    A1_ODO_7E0: 29696
+  response: 7E8076210E000007400
