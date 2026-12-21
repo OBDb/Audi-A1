@@ -10,6 +10,9 @@ test_cases:
     A1_FUEL_LEVEL_INPUT_V1: 6
   response: 7E8056214B40258
 - expected_values:
+    A1_FUEL_LEVEL_INPUT_V1: 7
+  response: 7E8056214B402BC
+- expected_values:
     A1_FUEL_LEVEL_INPUT_V1: 12
   response: 7E8056214B404B0
 - expected_values:
