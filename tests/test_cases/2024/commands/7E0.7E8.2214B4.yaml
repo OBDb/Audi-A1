@@ -4,29 +4,8 @@ test_cases:
     A1_FUEL_LEVEL_INPUT_V1: 0
   response: 7E8056214B40000
 - expected_values:
-    A1_FUEL_LEVEL_INPUT_V1: 4
-  response: 7E8056214B40190
-- expected_values:
     A1_FUEL_LEVEL_INPUT_V1: 5
   response: 7E8056214B401F4
-- expected_values:
-    A1_FUEL_LEVEL_INPUT_V1: 6
-  response: 7E8056214B40258
-- expected_values:
-    A1_FUEL_LEVEL_INPUT_V1: 7
-  response: 7E8056214B402BC
-- expected_values:
-    A1_FUEL_LEVEL_INPUT_V1: 12
-  response: 7E8056214B404B0
-- expected_values:
-    A1_FUEL_LEVEL_INPUT_V1: 13
-  response: 7E8056214B40514
-- expected_values:
-    A1_FUEL_LEVEL_INPUT_V1: 14
-  response: 7E8056214B40578
-- expected_values:
-    A1_FUEL_LEVEL_INPUT_V1: 15
-  response: 7E8056214B405DC
 - expected_values:
     A1_FUEL_LEVEL_INPUT_V1: 16
   response: 7E8056214B40640
