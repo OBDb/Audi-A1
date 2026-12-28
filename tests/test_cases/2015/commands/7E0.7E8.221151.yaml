@@ -7,5 +7,5 @@ test_cases:
     A1_MISFIRES__CYL__4: 34375
   response: '7E8056211518647'
 - expected_values:
-    A1_MISFIRES__CYL__4: 34508
-  response: 7E80562115186CC
+    A1_MISFIRES__CYL__4: 34512
+  response: 7E80562115186D0
