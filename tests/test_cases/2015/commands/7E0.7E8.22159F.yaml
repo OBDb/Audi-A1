@@ -10,8 +10,8 @@ test_cases:
     A1_HIGH_FUEL_P_ACT: 14.336
   response: 7E80562159F7000
 - expected_values:
-    A1_HIGH_FUEL_P_ACT: 15.7435
-  response: 7E80562159F7AFF
+    A1_HIGH_FUEL_P_ACT: 19.9675
+  response: 7E80562159F9BFF
 - expected_values:
     A1_HIGH_FUEL_P_ACT: 20.7865
   response: 7E80562159FA265
