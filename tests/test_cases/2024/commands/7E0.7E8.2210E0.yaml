@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     A1_ODO_7E0: 29696
   response: 7E8076210E000007400
+- expected_values:
+    A1_ODO_7E0: 29952
+  response: 7E8076210E000007500
